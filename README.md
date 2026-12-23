@@ -2,8 +2,8 @@
 
 A production-grade, real-time polling application built for the **GUVI HCL Developer Internship** task. Creators launch polls behind JWT authentication, share a short `/p/:slug` link or scannable QR code, and watch audience votes stream in instantaneously across connected viewers with zero page refreshes.
 
-**Live Demo:** `<add live Vercel URL after deploy>`  
-**API Health:** `<add live Render URL>/api/health`
+**Live Demo:** https://pulsepoll-tan.vercel.app  
+**API Health:** https://pulsepoll-backend-8lgc.onrender.com/api/health
 
 ---
 
