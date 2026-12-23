@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: pulsepoll-backend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: GIN_MODE
+        value: release
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: pulsepoll
+      - key: REDIS_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRY_HOURS
+        value: "72"
+      - key: FRONTEND_URL
+        sync: false
+      - key: VOTE_RATE_LIMIT_PER_MIN
+        value: "15"
+      - key: AUTH_RATE_LIMIT_PER_MIN
+        value: "20"
